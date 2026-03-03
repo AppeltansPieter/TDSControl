@@ -1,7 +1,6 @@
 #pragma once
 #include <Eigen/Dense>
 #include <functional>
-#include <iostream>
 
 namespace tds::internal {
 

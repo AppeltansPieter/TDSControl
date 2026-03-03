@@ -35,13 +35,18 @@ set(TDS_CONTROL_HEADERS
         src/utils/thomas_algorithm.hpp
         src/utils/cubic_spline.hpp
         src/utils/grid_iterator.hpp
-        tests/convert_reader_data.hpp)
+        src/optimization/bfgs.hpp
+)
 
 set(TDS_CONTROL_SRC src/tds.cpp src/roots.cpp src/discretization/spectral.cpp
         src/compute_N_rhp.cpp
         src/utils/grid_iterator.cpp
         src/utils/cubic_spline.cpp
-        src/utils/thomas_algorithm.cpp)
+        src/utils/thomas_algorithm.cpp
+        src/optimization/bfgs.cpp
+        src/optimization/gsa.cpp
+        src/optimization/gsa.hpp
+)
 
 find_package(Eigen3 QUIET NO_MODULE)
 if(NOT Eigen3_FOUND)
